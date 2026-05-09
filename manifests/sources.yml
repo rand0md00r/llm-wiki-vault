@@ -1,0 +1,45 @@
+sources:
+  - id: karpathy-llm-wiki
+    title: Karpathy - LLM Wiki
+    type: gist
+    url: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
+    raw_path: raw/inbox/2026-05-08-karpathy-llm-wiki.md
+    wiki_page: wiki/sources/2026-05-08-karpathy-llm-wiki.md
+    added: 2026-05-08
+    status: ingested
+  - id: pi0-vla-flow-model
+    title: "pi0: A Vision-Language-Action Flow Model for General Robot Control"
+    type: paper
+    arxiv_id: 2410.24164v4
+    url: https://arxiv.org/abs/2410.24164
+    raw_path: raw/inbox/2410.24164v4.pdf
+    wiki_page: wiki/sources/2026-05-08-pi0-vla-flow-model.md
+    added: 2026-05-08
+    status: ingested
+  - id: pi05-open-world-generalization
+    title: "pi0.5: a Vision-Language-Action Model with Open-World Generalization"
+    type: paper
+    arxiv_id: 2504.16054v1
+    url: https://arxiv.org/abs/2504.16054
+    raw_path: raw/inbox/pi0_5__2504.16054v1.pdf
+    wiki_page: wiki/sources/2026-05-08-pi05-open-world-generalization.md
+    added: 2026-05-08
+    status: ingested
+  - id: pistar06-recap
+    title: "pi*0.6: a VLA That Learns From Experience"
+    type: paper
+    arxiv_id: 2511.14759v2
+    url: https://arxiv.org/abs/2511.14759
+    raw_path: raw/inbox/pi0_6__2511.14759v2.pdf
+    wiki_page: wiki/sources/2026-05-08-pistar06-recap.md
+    added: 2026-05-08
+    status: ingested
+  - id: pi07-steerable-generalist-vla
+    title: "pi0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities"
+    type: paper
+    arxiv_id: 2604.15483v2
+    url: https://arxiv.org/abs/2604.15483
+    raw_path: raw/inbox/pi0_7__2604.15483v2.pdf
+    wiki_page: wiki/sources/2026-05-08-pi07-steerable-generalist-vla.md
+    added: 2026-05-08
+    status: ingested
